@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFAFE">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/detailPerfumeName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="J'adore"
+            android:textColor="#5E6CFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/detailBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Dior"
+            android:textColor="#7565AA"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Top Note"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/detailTop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Middle Note"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/detailMiddle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Base Note"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/detailBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mood"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/detailMood"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#7565AA"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="※ 향수명을 터치하면 관련 정보를 확인할 수 있으며, 구글 검색 페이지로 이동합니다."
+            android:textColor="#7565AA"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>

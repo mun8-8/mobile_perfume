@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFAFE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/timingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="40dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/timingTitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="발향 시점을 선택하세요"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2D1B4E"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/selectedInfoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="선택한 향(시트러스 - 레몬)이 언제 발향되었으면 좋겠나요?"
+            android:textSize="18sp"
+            android:textColor="#2D1B4E"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="28dp" />
+
+        <Button
+            android:id="@+id/topNoteButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="탑노트 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/topNoteDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Top Note (Head Note)\n
+향수를 뿌린 직후 가장 먼저 느껴지는 향입니다.\n
+향수의 첫인상을 결정하며, 가볍고 휘발성이 높은 향료로 이루어져 있습니다.\n
+보통 5~15분 정도 지속됩니다.\n"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/middleNoteButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="미들노트 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/middleNoteDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Middle Note (Heart Note)\n
+향수의 중심이 되는 단계입니다.\n
+전체 향의 약 70%를 차지하며, 향수의 분위기와 개성을 결정합니다.\n
+다른 향들과 자연스럽게 어우러지는 역할을 합니다.\n
+약 20~60분 정도 지속됩니다.\n"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/baseNoteButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="베이스노트 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/baseNoteDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Base Note (Bottom Note)\n
+향수의 마지막까지 남는 잔향으로, 가장 오래 지속되는 향입니다.\n
+향수의 마무리를 담당하며 깊고 부드러운 느낌을 줍니다.\n
+향의 깊이와 지속력을 높여줍니다.\n
+보통 6시간 이상 유지됩니다.\n"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/nextTimingButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/category_button_selected_background"
+            android:text="다음"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</ScrollView>
+    <!-- activity_timing -->

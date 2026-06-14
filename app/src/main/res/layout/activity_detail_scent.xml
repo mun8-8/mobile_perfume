@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFAFE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/detailScentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="40dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/detailTitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="세부 향을 선택하세요"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2D1B4E"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/selectedCategoryText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="선택한 계열: Floral"
+            android:textSize="18sp"
+            android:textColor="#7C5AC7"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/scentButton1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="장미"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/category_button_background"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/scentDescription1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="설명1"
+            android:textSize="16sp"
+            android:textColor="#4A3A68"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/accordion_background"
+            android:visibility="gone"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/scentButton2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="자스민"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/category_button_background"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/scentDescription2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="설명2"
+            android:textSize="16sp"
+            android:textColor="#4A3A68"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/accordion_background"
+            android:visibility="gone"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/scentButton3"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="라일락"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/category_button_background"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/scentDescription3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="설명3"
+            android:textSize="16sp"
+            android:textColor="#4A3A68"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/accordion_background"
+            android:visibility="gone"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/scentButton4"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="백합"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:background="@drawable/category_button_background"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/scentDescription4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="설명4"
+            android:textSize="16sp"
+            android:textColor="#4A3A68"
+            android:lineSpacingExtra="6dp"
+            android:background="@drawable/accordion_background"
+            android:visibility="gone"
+            android:layout_marginBottom="16dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/nextDetailButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="다음"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:background="@drawable/category_button_selected_background" />
+
+    </LinearLayout>
+</ScrollView>
+<!-- activity_detail_scent -->

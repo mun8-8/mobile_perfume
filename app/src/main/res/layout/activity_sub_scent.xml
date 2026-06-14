@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFAFE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/subScentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="40dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/subScentTitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="보조향을 선택하세요"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#2D1B4E"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:id="@+id/subScentInfoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="선택한 향(시트러스 - 레몬 / 탑노트)과 함께 어떤 보조향이 느껴지면 좋겠나요?"
+            android:textSize="18sp"
+            android:textColor="#2D1B4E"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="28dp" />
+
+        <Button
+            android:id="@+id/muskButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="머스크 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/muskDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Musk: 포근하고 부드러운 잔향을 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/powderyButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="파우더리 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/powderyDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Powdery: 보송보송하고 부드러운 느낌을 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/woodyButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="우디 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/woodyDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Woody: 차분하고 깊이감 있는 분위기를 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/citrusButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="시트러스 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/citrusDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Citrus: 산뜻하고 상쾌한 느낌을 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/orientalButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="오리엔탈 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/orientalDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Oriental: 따뜻하고 달콤하면서도 이국적인 분위기를 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/greenButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/category_button_background"
+            android:text="그린 ▼"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/greenDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/accordion_background"
+            android:lineSpacingExtra="6dp"
+            android:text="Green: 싱그럽고 자연스러운 느낌을 더해주는 향"
+            android:textColor="#4A3A68"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/nextSubScentButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/category_button_selected_background"
+            android:text="다음"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</ScrollView>
+    <!-- activity_sub_scent -->
